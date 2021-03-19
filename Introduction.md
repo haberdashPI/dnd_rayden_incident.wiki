@@ -7,9 +7,3 @@ You and the others in your village that experienced similar transformations have
 Up to now, you've thought little about your long-term plans, still reeling from the sudden and unpleasant changes in your life. Duke Isren, lord of these lands, has agents who seem to be hunting you down. You've barely avoided capture twice now, and one of your companions, Samuel Tanner, has already been slain during a prior encounter. They seem intent on hunting you all down, and either capturing you or killing you if necessary. It is not clear how much longer you can evade them. Exhaustion and hunger are starting to take their toll.
 
 You do know that there are others like you, (you've seen them held in jail carts surrounded by the Duke's agents), and you've seen several rifts open in the sky, far in the distance.
-
-## Background
-
-Everyone was recently living in the backwater village of Hovran. The world, as far as you know, has no experience with the supernatural until now.
-
-You lived in Hovran for at least a few years (maybe all your life), and probably know little of the outside world beyond the neighboring villages and the closest city (Rayden).
