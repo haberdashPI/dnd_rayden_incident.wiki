@@ -1,3 +1,5 @@
+<img src="https://github.com/haberdashPI/dnd_rayden_incident/blob/main/isren_arms.png" width="200" align="left">
+
 The Isren Dutchy, lead by Duke Marcus Isren, is state along the cost of the [[Abroleon Sea]], with a mediterranean climate. The [[Shimon Mountains]] mark the northern border and the ocean falls to the south and east. 
 
 There are two neighboring states. The [[Dutchy of Karkao|Karkao Dutchy]], consisting of several large islands in [[Abrolean Sea]], and the [[Dutchy of Urth|Urth Dutchy]], falling to the west amongst a jungle. 
