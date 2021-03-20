@@ -4,7 +4,7 @@ There are two neighboring states. The [[Dutchy of Karkao|Karkao Dutchy]], consis
 
 ## Tech Level
 
-"D&D Medieval": i.e. things you can find in the PHB are fair game. Guns would exist in certain quarters of the world, but they are mostly unheard of in the [[Isren Dutchy]]. If you can conceive of a plausible backstory for why you'd have a gun, you can have it. Bullets would be hard to come by.
+"D&D Medieval": i.e. things you can find in the PHB are fair game. Guns would exist in certain quarters of the world, but they are mostly unheard of in the Isren Dutchy. Bullets would be hard to come by.
 
 ## Religion
 
@@ -16,4 +16,4 @@ Early feudal, but with less patriarchy: the Duke himself plays little direct rol
 
 ## History
 
-You know little. The past was filled with more advanced technology, there are hints of this throughout the region. Ruins of ancient cities built of some [[Mysterious Ancient Material]]. 
+You know little. The past was filled with more advanced technology, there are hints of this throughout the region. Ruins of ancient cities are built of some [[Mysterious Ancient Material]]. 
