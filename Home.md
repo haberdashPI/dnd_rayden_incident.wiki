@@ -4,7 +4,7 @@ Welcome to the wiki. If you'd like to be able to create and edit entries in the 
 
 - [[Introduction]]
 - [[Characters]]
-- [[Regions]]
+- [[Locations]]
 
 # House Rules
 
