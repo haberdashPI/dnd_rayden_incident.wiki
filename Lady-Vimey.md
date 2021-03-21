@@ -1,1 +1,0 @@
-Lady Vimey resides in the city of [[Rayden]]. Vimey is a stern, but generally "fair" ruler of her lands.
