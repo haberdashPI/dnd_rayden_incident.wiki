@@ -1,4 +1,4 @@
-# The companions
+# The Refugees of Hovran
 
 - [[Lasswyn Starhuddle]] Former theatre director
 - [[Harold Hide]] Former theatre tech
@@ -6,9 +6,10 @@
 - [[Willis Hatchet]] A ten year old boy
 - …
 
-# Deceased members of the companions
+# Deceased Refugess
 - [[Samuel Tanner]] Former... tanner.
 
-Leaders of the Realm
+# Nobility
 - [[Duke Isren]] 
+- [[Equire Farlow Mayfly]]
 - [[Lord Vimey]] Baroness residing in [[Rayden]]
