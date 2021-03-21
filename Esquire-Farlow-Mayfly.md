@@ -1,0 +1,1 @@
+Farlow Mayfly is a minor noble owning a small plot of land, just north and west of Hovran. He helps manage the books at the mines near the edge of his property. He is known and well-liked some of the villagers who are indentured at the mine. They don't say why.
