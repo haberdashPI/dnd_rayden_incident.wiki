@@ -1,3 +1,7 @@
 - [[Isren Dutchy]]
+  - [[Shimon Mountains]]
   - [[Hovran]]
+    - [[Yuster Mines]]
   - [[Rayden]]
+  - [[Abroleon Sea]]
+- [[Karkao Dutchy]]
