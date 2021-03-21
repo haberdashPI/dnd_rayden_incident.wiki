@@ -2,7 +2,9 @@ Welcome to the wiki. If you'd like to be able to create and edit entries in the 
 
 # World
 
-You probably want to start with the [[Introduction]], and then read about the [[Characters]].
+- [[Introduction]]
+- [[Characters]]
+- [[Regions]]
 
 # House Rules
 
