@@ -1,4 +1,4 @@
-**NPC**
+**NPC**<br/>
 **Class**: Aberrant Sorcerer<br/>
 **Race**: Kalashtar<br/>
 **Notes**: If anyone chooses another magic user, don't worry too much about overlapping with Willis's abilities. He is an unreliable combatant, and does not always participate.
