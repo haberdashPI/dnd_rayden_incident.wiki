@@ -11,5 +11,5 @@
 
 # Nobility
 - [[Duke Isren]] 
-- [[Equire Farlow Mayfly]]
+- [[Esquire Farlow Mayfly]]
 - [[Lord Vimey]] Baroness residing in [[Rayden]]
