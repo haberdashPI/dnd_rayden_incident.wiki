@@ -1,3 +1,7 @@
+**PC**<br/>
+**Class**: Monk - Path of Mercy**<br/>
+**Race**: Aarakorca<br/>
+
 Those born or living in [[Hovran]] know of Gunther Arzt. If you lived in Horvan as a child, when you disobeyed or did something dangerous your parents might have threatened to "To give you over to the Old Crow".
 
 As a child, he might have been an object of your nightmares; when you suffered from a fever or broken limb, your parents would usher in Gunther, an ancient figure hollowed from age, swaddled in heavy black robes that reek of decaying posies, his hunched form looking at you through the lifeless glass lenses of a crow mask, poking and prodding and forcing you to consume disgusting potions.
