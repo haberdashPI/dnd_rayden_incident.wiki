@@ -9,7 +9,12 @@
 # Deceased Refugess
 - [[Samuel Tanner]] Former... tanner.
 
+# Hovran Villagers
+- [[Kreal Lipspit]] The town miller.
+
 # Nobility
 - [[Duke Isren]] 
 - [[Esquire Farlow Mayfly]]
 - [[Lord Vimey]] Baroness residing in [[Rayden]]
+- [[Dame Kalliworth]] A knight who oversees the administration of Hovran.
+
