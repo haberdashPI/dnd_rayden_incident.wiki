@@ -10,8 +10,8 @@
 - [[Samuel Tanner]] Former... tanner.
 
 # Freepersons
-- [[Kreal Lipspit]] The town miller.
-- [[Helbrin Rockswallow]] Inn keep.
+- [[Kreal Lipspit]] The Miller.
+- [[Helbrin Rockswallow]] The inn keep.
 - [[Bettle Hatsnatch]] The forman at [[Yuster Mines]]
 
 # Nobility
