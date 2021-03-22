@@ -1,1 +1,1 @@
-In charge of [[Yuster Mines]], Gramm is a spiteful and petty authority. He resents his assignment to [[Yuster Mines]] by [[Lord Vimey]].
+Gramm is a spiteful and petty authority. He resents his assignment to [[Yuster Mines]] by [[Lord Vimey]].
