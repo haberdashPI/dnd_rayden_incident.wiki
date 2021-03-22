@@ -1,0 +1,22 @@
+# The Refugees of Hovran
+
+- [[Lasswyn Starhuddle]] Former theatre director
+- [[Harold Hide]] Former theatre tech
+- [[Gunther Artz]] Former medicine man
+- [[Willis Hatchet]] A ten year old boy
+- …
+
+# Deceased Refugees
+- [[Samuel Tanner]] Former... tanner.
+
+# Freepersons
+- [[Kreal Lipspit]] The Miller.
+- [[Helbrin Rockswallow]] The inn keep.
+- [[Bettle Hatsnatch]] The forman at [[Yuster Mines]]
+
+# Nobility
+- [[Duke Isren]] 
+- [[Esquire Farlow Mayfly]]
+- [[Lord Vimey]] Baroness residing in [[Rayden]]
+- [[Dame Kalliworth]] A knight who oversees the administration of Hovran.
+- [[Sir Jonas Gramm]]
