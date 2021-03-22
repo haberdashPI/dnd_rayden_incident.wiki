@@ -1,3 +1,3 @@
 To most of the world, Farlow Mayfly is a minor noble owning a small plot of land, just north and west of Hovran. He is a serious man in his mid 30s with an apparent history of successful administration of mines. He manages a mine, just north of his property, for [[Lord Vimey]]. Despite his lack of humor, is well liked by the workers.
 
-In truth, [[Lasswyn]], using a disguise kit and forgery kit has crafted Farlow Mayfly as a second identity. She managed to take the place of the late Esquire Mayfly, after his untimely, and unknown death.
+In truth, [[Lasswyn | Lasswyn Starhuddle]], using a disguise kit and forgery kit has crafted Farlow Mayfly as a second identity. She managed to take the place of the late Esquire Mayfly, after his untimely, and unknown death.
