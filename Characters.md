@@ -11,6 +11,7 @@
 
 # Hovran Villagers
 - [[Kreal Lipspit]] The town miller.
+- [[Helbrin Rockswallow]] Inn keep.
 
 # Nobility
 - [[Duke Isren]] 
