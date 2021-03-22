@@ -1,1 +1,1 @@
-Yuster Mines lies just north of [[Hovran]], and is an important source of iron in the local region. It is managed by [[Esquire Farlow Mayfly]].
+Yuster Mines lies just north of [[Hovran]], and is an important source of iron in the local region. It is run by [[Sir Jonas Gramm]], and the books are managed by [[Esquire Farlow Mayfly]].
