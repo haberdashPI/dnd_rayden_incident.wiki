@@ -1,4 +1,6 @@
-# The Refugees of Hovran
+# Characters
+
+## The Refugees of Hovran
 
 - [[Lasswyn Starhuddle]] Former theatre director
 - [[Harold Hide]] Former theatre tech
@@ -6,15 +8,15 @@
 - [[Willis Hatchet]] A ten year old boy
 - …
 
-# Deceased Refugees
+## Deceased Refugees
 - [[Samuel Tanner]] Former... tanner.
 
-# Freepersons
+## Freepersons
 - [[Kreal Lipspit]] The Miller.
 - [[Helbrin Rockswallow]] The inn keep.
 - [[Bettle Hatsnatch]] The forman at [[Yuster Mines]]
 
-# Nobility
+## Nobility
 - [[Duke Isren]] 
 - [[Esquire Farlow Mayfly]]
 - [[Lord Vimey]] Baroness residing in [[Rayden]]
