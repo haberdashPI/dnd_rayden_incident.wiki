@@ -3,7 +3,7 @@ Welcome to the wiki. If you'd like to be able to create and edit entries in the 
 # World
 
 - [[Introduction]]
-- [[Characters | _Sidbar Characters]]
+- [[Characters | _Sidebar Characters]]
 - [[Locations]]
 
 # House Rules
