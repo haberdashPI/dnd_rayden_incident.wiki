@@ -1,0 +1,1 @@
+Lyda Kalliworth is a knight under the service [[Lord Vimey]], who oversees administration and protection of the north eastern villages surrounding [[Rayden]].
