@@ -6,7 +6,7 @@
 - [[Willis Hatchet]] A ten year old boy
 - …
 
-# Deceased Refugess
+# Deceased Refugees
 - [[Samuel Tanner]] Former... tanner.
 
 # Freepersons
