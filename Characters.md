@@ -9,9 +9,10 @@
 # Deceased Refugess
 - [[Samuel Tanner]] Former... tanner.
 
-# Hovran Villagers
+# Freepersons
 - [[Kreal Lipspit]] The town miller.
 - [[Helbrin Rockswallow]] Inn keep.
+- [[Bettle Hatsnatch]] The forman at [[Yuster Mines]]
 
 # Nobility
 - [[Duke Isren]] 
