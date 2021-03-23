@@ -10,4 +10,4 @@ Up to now, you've thought little about your long-term plans, still reeling from 
 
 You do know that there are others like you, (you've seen them held in jail carts surrounded by the Duke's agents), and you've seen several rifts open in the sky, far in the distance.
 
-[[Locations]]
+[[Character Creation]]
