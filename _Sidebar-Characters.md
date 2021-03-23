@@ -1,5 +1,3 @@
-# Characters
-
 ## The Refugees of Hovran
 
 - [[Lasswyn Starhuddle]] Former theatre director
@@ -22,3 +20,6 @@
 - [[Lord Vimey]] Baroness residing in [[Rayden]]
 - [[Dame Kalliworth]] A knight who oversees the administration of Hovran.
 - [[Sir Jonas Gramm]]
+
+# House Rules
+- [[Character Creation]]
