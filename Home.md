@@ -1,6 +1,10 @@
-# The Story So Far
+# Welcome!
 
-## A rift opens in Hovran
+This is the wiki for the Rayden Incident D&D campaign. To edit this wiki, which I encourage, you will first need to add you as a contributor (just [open an issue](https://github.com/haberdashPI/dnd_rayden_incident/issues/new) to make the request).
+
+## The Story So Far
+
+### A rift opens in Hovran
 
 It all began when the sky split open. You looked up and saw a rift in the world—a giant, ragged window to another place. It tore itself through the sky, showing stars you didn't recognize, and then it shot down to the earth, revealing a strange, alien landscape: trees with thin, wispy trunks covered in a thick glistening ooze, fist sized, jelly-fish like creatures floating in the air, glowing in the moonlight, and blue grass that moved and writhed like it was alive. Before you could react, the rift expanded, moving faster than thought; your vision grew dark and pain overwhelmed all other senses. 
 
