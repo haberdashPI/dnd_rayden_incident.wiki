@@ -1,5 +1,5 @@
 **PC**<br/>
-**Class**: Monk - Path of Mercy**<br/>
+**Class**: Monk - Path of Mercybr/>
 **Race**: Aarakorca<br/>
 
 Those born or living in [[Hovran]] know of Gunther Arzt. If you lived in Horvan as a child, when you disobeyed or did something dangerous your parents might have threatened to "To give you over to the Old Crow".
