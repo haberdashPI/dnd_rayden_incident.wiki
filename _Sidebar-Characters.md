@@ -21,5 +21,15 @@
 - [[Dame Kalliworth]] A knight who oversees the administration of Hovran.
 - [[Sir Jonas Gramm]]
 
-# House Rules
+## House Rules
 - [[Character Creation]]
+
+## Locations
+- [[Isren Dutchy]]
+  - [[Shimon Mountains]]
+  - [[Hovran]]
+    - [[Yuster Mines]]
+  - [[Rayden]]
+  - [[Abroleon Sea]]
+- [[Karkao Dutchy]]
+- [[Urth Dutchy]]
