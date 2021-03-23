@@ -1,6 +1,6 @@
-# The Story So Fary
+# The Story So Far
 
-## The opening of the rift
+## A rift opens in Hovran
 
 It all began when the sky split open. You looked up and saw a rift in the world—a giant, ragged window to another place. It tore itself through the sky, showing stars you didn't recognize, and then it shot down to the earth, revealing a strange, alien landscape: trees with thin, wispy trunks covered in a thick glistening ooze, fist sized, jelly-fish like creatures floating in the air, glowing in the moonlight, and blue grass that moved and writhed like it was alive. Before you could react, the rift expanded, moving faster than thought; your vision grew dark and pain overwhelmed all other senses. 
 
