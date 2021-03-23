@@ -1,1 +1,1 @@
-Gramm is a spiteful and petty authority. He resents his assignment to [[Yuster Mines]] by [[Lord Vimey]].
+Gramm is a Knight assigned to [[Yuster Mines]] by [[Lord Vimey]]. He is a spiteful and petty authority who resents his assignment.
