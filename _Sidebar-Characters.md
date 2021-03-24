@@ -1,30 +1,42 @@
-## The Refugees of Hovran
+# Characters
 
+<details>
+<summary>Refugees of Hovran</summary>
+
+## Living
 - [[Lasswyn Starhuddle]] Former theatre director
 - [[Harold Hide]] Former theatre tech
 - [[Gunther Artz]] Former medicine man
 - [[Willis Hatchet]] A ten year old boy
 - …
 
-## Deceased Refugees
+## Deceased
 - [[Samuel Tanner]] Former... tanner.
+</details>
 
-## Freepersons
+<details>
+<summary>Peasantry</summary>
+
 - [[Kreal Lipspit]] The Miller.
 - [[Helbrin Rockswallow]] The inn keep.
 - [[Bettle Hatsnatch]] The forman at [[Yuster Mines]]
+</details>
 
-## Nobility
+<details>
+<summary>Nobility</summary>
+
 - [[Duke Isren]] 
 - [[Esquire Farlow Mayfly]] minor noble near [[Hovran]]
 - [[Lord Vimey]] Baroness residing in [[Rayden]]
 - [[Dame Kalliworth]] A knight who oversees the administration of Hovran.
 - [[Sir Jonas Gramm]]
+</details>
 
-## House Rules
-- [[Character Creation]]
+# Locations
 
-## Locations
+<details>
+<summary>Isren Dutchy</summary>
+
 - [[Isren Dutchy]]
   - [[Shimon Mountains]]
   - [[Hovran]]
@@ -33,3 +45,9 @@
   - [[Abroleon Sea]]
 - [[Karkao Dutchy]]
 - [[Urth Dutchy]]
+</details>
+
+# House Rules
+<details>
+- [[Character Creation]]
+</details>
