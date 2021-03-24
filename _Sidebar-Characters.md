@@ -49,5 +49,6 @@
 
 # House Rules
 <details>
+
 - [[Character Creation]]
 </details>
