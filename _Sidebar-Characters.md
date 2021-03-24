@@ -16,7 +16,7 @@
 
 ## Nobility
 - [[Duke Isren]] 
-- [[Esquire Farlow Mayfly]] minor nobel near [[Hovran]]
+- [[Esquire Farlow Mayfly]] minor noble near [[Hovran]]
 - [[Lord Vimey]] Baroness residing in [[Rayden]]
 - [[Dame Kalliworth]] A knight who oversees the administration of Hovran.
 - [[Sir Jonas Gramm]]
