@@ -1,6 +1,6 @@
 # Welcome!
 
-This is the wiki for the Rayden Incident D&D campaign. To edit this wiki, which I encourage, you will first need to add you as a contributor (just [open an issue](https://github.com/haberdashPI/dnd_rayden_incident/issues/new) to make the request).
+This is the wiki for the Rayden Incident D&D campaign. To edit this wiki, which I encourage, I will first need to add you as a contributor (just [open an issue](https://github.com/haberdashPI/dnd_rayden_incident/issues/new) to make the request).
 
 ## The Story So Far
 
