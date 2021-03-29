@@ -1,3 +1,5 @@
+<img src="https://s3.amazonaws.com/files.d20.io/images/210657263/8ZPP0l4FWeJYkWpw5az9mA/med.png?1616613870" align="left"/>
+
 **NPC**<br/>
 **Class**: Aberrant Sorcerer<br/>
 **Race**: Kalashtar<br/>
