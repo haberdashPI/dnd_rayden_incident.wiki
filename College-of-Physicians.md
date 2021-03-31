@@ -1,1 +1,1 @@
-Probably based in [[Karkao|Karkao Dutchy]]. The organization that trained [[Gunther Artz]]
+Probably based in [[Karkao|Karkao Dutchy]]. The organization that [[Gunther Artz]] was banned from.
