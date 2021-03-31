@@ -10,3 +10,7 @@ Everyone was recently living in the backwater village of [[Hovran]]. The world, 
 ## Bonus Feat
 
 Describe at least one meaningful relationship with another party member (or the deceased [[Samuel Tanner]]) that existed before your transformation (that's consistent with that character's backstory), and how it has evolved since your transformation.
+
+## Bonus Inspiration
+
+See the [discussion board](https://github.com/haberdashPI/dnd_rayden_incident/discussions/3)
