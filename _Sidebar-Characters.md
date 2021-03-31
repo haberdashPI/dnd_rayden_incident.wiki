@@ -32,6 +32,9 @@
 - [[Sir Jonas Gramm]]
 </details>
 
+# Organizations
+- [[College of Physicians]]
+
 # Locations
 
 <details>
