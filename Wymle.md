@@ -1,0 +1,1 @@
+A village to the southwest of [[Rayden]]. Most people in [[Hovran]] have heard its name, but probably not much else.
