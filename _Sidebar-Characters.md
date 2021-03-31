@@ -41,6 +41,8 @@
   - [[Shimon Mountains]]
   - [[Hovran]]
     - [[Yuster Mines]]
+  - [[Ammis]]
+  - [[Wymle]]
   - [[Rayden]]
   - [[Abroleon Sea]]
 - [[Karkao Dutchy]]
