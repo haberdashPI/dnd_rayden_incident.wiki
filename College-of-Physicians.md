@@ -1,1 +1,1 @@
-Probably based in [[Karkao|Karkao Dutchy]].
+Probably based in [[Karkao|Karkao Dutchy]]. The organization that trained [[Gunther Artz]]
