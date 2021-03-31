@@ -1,0 +1,1 @@
+Ammis is a small village to the west of [[Hovran]]. Some of the people from [[Hovran]] have distant relatives who live here.
