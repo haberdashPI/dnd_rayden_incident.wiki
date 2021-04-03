@@ -1,0 +1,1 @@
+Duke Marcus Isren, lord of [[Isren Duthcy]], normally stays out the affairs of individual provinces. His recent intervention in response the rift opening is uncharacteristic.
