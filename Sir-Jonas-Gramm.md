@@ -1,1 +1,1 @@
-Gramm is a Knight assigned to [[Yuster Mines]] by [[Lord Vimey]]. He is a spiteful and petty authority who resents his assignment.
+Gramm is a Knight previosuly assigned to [[Yuster Mines]] by [[Lord Vimey]]. He was a spiteful and petty authority who resented his assignment. The villagers of Hovran don't know where Gramm is now, and don't particularly care.
