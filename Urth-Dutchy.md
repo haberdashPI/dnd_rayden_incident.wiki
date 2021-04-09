@@ -1,1 +1,1 @@
-Lying to the west of Isren, this largely jungle filled region is a source of spices and stories about fantastic creatures (elephants).
+Lying to the west of [[Isren | Isren Dutchy]], this largely jungle filled region is a source of spices and stories about fantastic creatures (elephants).
