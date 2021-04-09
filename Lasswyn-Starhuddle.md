@@ -13,3 +13,9 @@ Unfortunately for her persecutors, she also gained powerful magics to defend her
 She was a well known and well liked local celebrity and very approachable.  She had many friends and organized many performances, meetings, events, etc.  She has siblings and parents in town who support(ed) her dreams.   There are lots of ways she could know other characters.  
 
 Feel free to connect backstory to any of this, other players.
+
+## Locals with significant relationships to Lasswyn
+
+- [[Helbrin Rockswallow]]
+- [[Kreal Lipspit]]
+- [[Bettle Hatsnatch]]
