@@ -1,0 +1,1 @@
+The late husband to [[Helbern Rockswallow]] and the former owner of the [[Wanderer's Folly Inn]].
