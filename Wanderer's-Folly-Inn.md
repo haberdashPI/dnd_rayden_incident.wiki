@@ -1,1 +1,1 @@
-The local inn of [[Hovran]], owned by [[Helbrin | Helbrin Rockswallow]], inherited from her late husband roughly ten years ago. [[Lasswyn | Lasswyn Starhuddle]] is often found here hosting various local events.
+Formally the New Horizons Boarding House for Travelers, Adventurers, and Wayward Folk, this is the local inn of [[Hovran]]. It's owned by [[Helbrin | Helbrin Rockswallow]], inherited from her late husband roughly ten years ago. [[Lasswyn | Lasswyn Starhuddle]] is often found here hosting various local events.
