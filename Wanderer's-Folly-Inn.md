@@ -1,0 +1,1 @@
+The local inn of [[Hovran]], owned by [[Helbrin | Helbrin Rockswallow]], inherited from her late husband roughly ten years ago. [[Lasswyn | Lasswyn Starhuddle]] is often found here hosting various local events.
