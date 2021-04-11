@@ -1,0 +1,1 @@
+Gunther Artz has mentioned this organization with some contempt. He was thrown out of this organization before he arrived in Hovran.
