@@ -8,6 +8,7 @@
 - [[Harold Hide]] Former theatre tech
 - [[Gunther Artz]] Former medicine man
 - [[Willis Hatchet]] A ten year old boy
+- [[FuzzySprinkles]] A ten your old boy's imagination made manifest??
 - …
 
 ## Deceased
