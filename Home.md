@@ -20,7 +20,7 @@ You do know that there are others like you, (you've seen them held in jail carts
 
 ### Saved by the Worm
 
-The world is changing rapidly. Today, you met your dead friend, Sam, alive and well again. Perhaps? There are some odd changes to Sam's appearance: the whites of his eyes are now a dark gray, and his skin has a soft blue light surrounding it. Is it really him? But he says there is a cave that the Duke's men and women are avoiding, where Sam has taken his family to stay. He says it should be a safe place to rest.
+The world is changing rapidly. Today, you met your dead friend, Sam, alive and well again. Perhaps? There are some odd changes to Sam's appearance: the whites of his eyes are now a dark gray, and his skin has a soft blue light surrounding it. Is it really him? But he says there is a cave that the Duke's men and women are avoiding, where Sam has taken his family to stay. From what he can tell, it should be safe to rest there.
 
 Today, you also found yourselves saved by a worm that could probably eat all of the villagers in Hovran if it wanted to. The Duke's agents were chasing you to the brink of exhaustion, filling you with arrows. You heard the sounds of hooves of approaching Knights, ready to take you down. And then, an immense sound, filling the air, like a chorus of deep and high pitched creatures all screaming at once, and a vibration in your skull. Screaming horses, and the crunch of armor were the only signs most of you had that the Knights had become lunch.
 
