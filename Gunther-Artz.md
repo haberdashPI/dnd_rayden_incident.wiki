@@ -1,3 +1,5 @@
+<img src="https://github.com/haberdashPI/dnd_rayden_incident/blob/main/lasswyn.png" align="left"/>
+
 **PC**<br/>
 **Class**: Monk - Path of Mercy<br/>
 **Race**: Aarakorca<br/>
