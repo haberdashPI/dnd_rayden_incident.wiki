@@ -4,7 +4,7 @@
 <summary>Refugees of Hovran</summary>
 
 - [[Lasswyn Starhuddle]] Former theatre director
-- [[Harold Hide]] Former theatre tech
+- [[Gilbert Codswallow]] Former blacksmith / theatre tech
 - [[Gunther Artz]] Former medicine man
 - [[Willis Hatchet]] A ten year old boy
 - [[FuzzySprinkles]] A ten your old boy's imagination made manifest... or was FuzzySprinkles always there??
