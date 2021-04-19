@@ -3,7 +3,6 @@
 <details>
 <summary>Refugees of Hovran</summary>
 
-## Living
 - [[Lasswyn Starhuddle]] Former theatre director
 - [[Harold Hide]] Former theatre tech
 - [[Gunther Artz]] Former medicine man
