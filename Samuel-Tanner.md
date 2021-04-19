@@ -17,3 +17,7 @@ When the arrow struck Samuel, Gunther rushed to his side, his shaking hands fumb
 
 Gunther loathes his failure to help Samuel at the end; what use was the knowledge he had if could simply be negated by a simple piece of metal and a mindless beast riding upon a horse?
 
+## Sam's Return
+
+Sam appears to have returned from the dead. There are some odd changes to his appearance: his skin now glows a faint blue and the whites of his eyes are a dark grey.
+
