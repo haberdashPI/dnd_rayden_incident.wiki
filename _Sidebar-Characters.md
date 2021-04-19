@@ -9,6 +9,7 @@
 - [[Willis Hatchet]] A ten year old boy
 - [[FuzzySprinkles]] A ten your old boy's imagination made manifest... or was FuzzySprinkles always there??
 - [[Samuel Tanner]] Former... tanner.
+- [[Roshi the Ronin]] An untamed, former tribsman of the Yubratha, who lived near Hovran.
 </details>
 
 <details>
