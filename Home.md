@@ -27,3 +27,30 @@ Today, you also found yourselves saved by a worm that could probably eat all of 
 FuzzySprinkls reports a worm 100-150ft in length, with the diameter of a house, transparent skin and glowing rainbow lights inside. You think you managed to escape its notice.
 
 And now, you stand in front of a cave. With the toll you took from the agents of Isren, and the exhaustion you feel, it had *better* be safe in there.
+
+### A rest in a not very-safe cave
+
+Arriving at a dark hole in the ground, surrounded by a fantastic forest filled with what appear to be fairies, and more of those strange enormous mushrooms, things do not seem quite right. Sam appears concerned about the changes in the forest, and rushes headlong into the cave. You all decide to follow him onwards. A trail of green slime leads into the cave. The sounds of the screams of the strange, enormous worm begin to emerge from deep within, and then a large collapse of rock and earth blocks everyone in.
+
+Inside the cave are a numerous [[floaters]] drifting in the air, and Sam is desperately scrabbling away at part of the collapsed cave, saying that the way to his family is through the collapse. Your initial search sets of a spraw of mushroom debris that puts Lasswyn and Gunther out of comission. Realizing this problem will take a while to solve, and hoping the effects of the mushroom will run their course, the lot of you rests, to recover some strength. Whether because of some power of this cave or an internal blooming of your new powers, you end the rest with far greater energy and new powers you did not know you had before.
+
+### Searching for a path onwards
+
+In your search for a way through the collapse you run into a number of complications: A large, slimy, green tinted bug and a few giant frogs try to eat you. FuzzySprinkles tries to find a way through the debris, but the ways he starts to try are only traversable with his unusual abilities to slip into small spaces. Willis notices that the trail of green slime continues within the cave.
+
+Sam now also seems out for the count: he is suffering from some form of hallucination.
+
+Eventually you discover a way out of the cavern you're trapped in, through a small wedge of stone that water runs through. The floaters follow you, growing increasingly interested in the violence between you and the other creatures of the cave. Roshi speaks to them, reassuring the floaters that you mean no harm to them.
+
+The narrow cavern you traverse opens up into a small pool, where more giant frogs are looking for lunch (you stop them) and the floaters grow increasingly agitated. You then find another narrow passage which leads into a wide open cavern.
+
+### A cavern of carnage
+
+This cavern is much larger, the walls of the cave rise above well above your head up some 20-30 feet in most places, and in the center up to roughly 60 ft. Inside this much larger area is a scene of destruction. Some ten to twenty floaters lie split open on the ground, with a few much larger floaters that lie dead as well. Green slime splatters the area and to the far right is an enormous worm: this one looks different than the transparent rainbow filled creature you saw before. It has a thick milky white carapace, similar to the outside of the grub you saw earlier, and a circular maw of teeth. It covers the ground in one corner, very much dead. 
+
+It is not long after your entry into this cavern when several of those grubs drop from the ceiling at once and quickly chew their way into parts of Gunther, Fuzzy Sprinkles and Roshi. This sudden burst of violence sends the floaters into a frenzy and they join you in fighting the grubs (though some begin to move closer towards the stragglers of your company as well). With the floaters' help, and Willis's first entry into the fray of combat, you all manage to keep the grubs from eating anyone, though Gunther suffers another hit from one of the mushrooms, taking him out of commission for a while.
+
+You find a whole host of eggs, which appear to contain the grubs you've been fighting. Roshi sets the entire lot of them on fire, and the unborn grubs all burn to death.
+
+### A new ally?
+
