@@ -36,21 +36,32 @@ Inside the cave are a numerous [[floaters]] drifting in the air, and Sam is desp
 
 ### Searching for a path onwards
 
-In your search for a way through the collapse you run into a number of complications: A large, slimy, green tinted bug and a few giant frogs try to eat you. FuzzySprinkles tries to find a way through the debris, but the ways he starts to try are only traversable with his unusual abilities to slip into small spaces. Willis notices that the trail of green slime continues within the cave.
+In your search for a way through the collapse you run into a number of complications: A large, slimy, green tinted bug and a few giant frogs try to eat you (you stop them). FuzzySprinkles tries to find a way through the debris, but the ways he starts to try are only traversable with his unusual abilities to slip into small spaces. Willis notices that the trail of green slime continues within the cave.
 
 Sam now also seems out for the count: he is suffering from some form of hallucination.
 
-Eventually you discover a way out of the cavern you're trapped in, through a small wedge of stone that water runs through. The floaters follow you, growing increasingly interested in the violence between you and the other creatures of the cave. Roshi speaks to them, reassuring the floaters that you mean no harm to them.
+Eventually you discover a way out of the cavern you're trapped in, through a small wedge of stone that water runs through. The floaters follow you, growing increasingly interested in the violence between you and the other creatures of the cave. Roshi speaks to them, reassuring the floaters that you mean no harm.
 
-The narrow cavern you traverse opens up into a small pool, where more giant frogs are looking for lunch (you stop them) and the floaters grow increasingly agitated. You then find another narrow passage which leads into a wide open cavern.
+The narrow cavern you traverse opens up into a small pool, where more giant frogs are looking for lunch (you keep them at bay) and the floaters grow increasingly agitated. You then find another narrow passage which leads into a wide open cavern.
 
 ### A cavern of carnage
 
-This cavern is much larger, the walls of the cave rise above well above your head up some 20-30 feet in most places, and in the center up to roughly 60 ft. Inside this much larger area is a scene of destruction. Some ten to twenty floaters lie split open on the ground, with a few much larger floaters that lie dead as well. Green slime splatters the area and to the far right is an enormous worm: this one looks different than the transparent rainbow filled creature you saw before. It has a thick milky white carapace, similar to the outside of the grub you saw earlier, and a circular maw of teeth. It covers the ground in one corner, very much dead. 
+This cavern is much larger, the walls of the cave rise well above your head up some 20-30 feet in most places, and in the center up to roughly 60 ft. Inside this much larger area is a scene of destruction. Some ten to twenty floaters lie split open on the ground, with a few much larger floaters that lie dead as well. Green slime splatters the area and to the far right is an enormous worm: this one looks different than the transparent rainbow filled creature you saw before. It has a thick milky white carapace, similar to the outside of the grub you saw earlier, and a circular maw of teeth. It covers the ground in one corner, very much dead. 
 
-It is not long after your entry into this cavern when several of those grubs drop from the ceiling at once and quickly chew their way into parts of Gunther, Fuzzy Sprinkles and Roshi. This sudden burst of violence sends the floaters into a frenzy and they join you in fighting the grubs (though some begin to move closer towards the stragglers of your company as well). With the floaters' help, and Willis's first entry into the fray of combat, you all manage to keep the grubs from eating anyone, though Gunther suffers another hit from one of the mushrooms, taking him out of commission for a while.
+It is not long after your entry into this cavern when several of those grubs drop from the ceiling at once and quickly chew their way into parts of Gunther, Fuzzy Sprinkles and Roshi. This abrubt burst of violence sends the floaters into a frenzy and they join you in fighting the grubs (though some begin to move closer towards the stragglers of your company as well). With the floaters' help, and Willis's first entry into the fray of combat, you all manage to keep the grubs from eating anyone. 
 
-You find a whole host of eggs, which appear to contain the grubs you've been fighting. Roshi sets the entire lot of them on fire, and the unborn grubs all burn to death.
+Before the fight can conclude, Gunther suffers another hit from one of the mushrooms, taking him out of commission for a while. You find a whole host of eggs, which appear to contain the grubs you've been fighting. Roshi sets the entire lot of them on fire, and you hear an unsettling chorus of screams.
 
 ### A new ally?
 
+A pitiful whimper directs you up higher into a raised area of the cave above the wide open area you just came from. You meet [Delphius], an Idris: some kind of colorful fairy, from the looks of them—their gender is not obvious. They seem well informed about the changes occurring in your world and provides some new insight into your situation. Along with Delphius is the carcass of a strange alien humanoid with thick pebbly skin, whose name—Delphius informs you—was [[Halgothiask]. Near him lies the body of an enormous worm, almost exactly like the one you saw eating the knights. Delphius names it an Emberworm. 
+
+Delphius, begins by assuming much of what the you all should know, most of which isn't actually do know. It eventually becomes clear that Delphius, the Emberworms, and Halthothiask are all from other worlds. Delphius explains that the Emberworms have invaded many worlds, and their motives are largely inscrutable to Delphius and were to Haltgothiask as well. However, one thing is clear: they leave chaos in their wake, and the civilizations of the worlds they encounter eventually collapse. Halgothiask's own world took several thousand years to fall into such oblivion. Halgothiask came here to try and stop their invasion of your world. 
+
+Delphius says you are welcome to take Halgothiask's equipment. He possesses some kind of magical longsword, a badly damaged set of plate armor and an unusual circlet, made of bone, which Delphius names the Circlet of Ith'ko. 
+
+Though it takes some questioning to make sense of what they're saying, it eventually becomes clear that all of you, through your transformation in the rift to another world, have become "effectively immortal". Upon your death you will, as Delphus puts it, "respawn". The curse of this re-spawning however, is your gradual descent into madness. Delphius warns that Sam has already run into some troubles on this front. The circlet of Ith'ko will at least partially protect the wearer, and anyone near them, from this madness, granting you the ability to retain your mind from re-spawn to re-spawn. Roshi places the circlet on his head, and it burrows into the surface of his skill. (Delphius explains that it can be removed, but will cause some pain in the process).
+
+With experimentation, Halgothiask's sword appears to be directing you somewhere: its runes glow when the sword points a particular direction, and when pointed properly, the bearer can feel a high frequency vibration.
+
+Delphius says they would like to join you on your travels. They're expectations for your upcoming journey and your own heroism appears somewhat optimistic, but they seem to accept everyone's hesitance at this prediction. 
