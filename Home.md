@@ -54,7 +54,7 @@ Before the fight can conclude, Gunther suffers another hit from one of the mushr
 
 ### A new ally?
 
-A pitiful whimper directs you up higher into a raised area of the cave above the wide open area you just came from. You meet [[Delphius]], an Irid: some kind of colorful fairy, from the looks of them—their gender is not obvious. They seem well informed about the changes occurring in your world and provides some new insight into your situation. Along with Delphius is the carcass of a strange alien humanoid with thick pebbly skin, whose name—Delphius informs you—was [[Halgothiask]. Near him lies the body of an enormous worm, almost exactly like the one you saw eating the knights. Delphius names it an Emberworm. 
+A pitiful whimper directs you up higher into a raised area of the cave above the wide open area you just came from. You meet [[Delphius]], an Irid: some kind of colorful fairy, from the looks of them—their gender is not obvious. They seem well informed about the changes occurring in your world and provides some new insight into your situation. Along with Delphius is the carcass of a strange alien humanoid with thick pebbly skin, whose name—Delphius informs you—was [[Halgothiask]]. Near him lies the body of an enormous worm, almost exactly like the one you saw eating the knights. Delphius names it an Emberworm. 
 
 Delphius, begins by assuming much of what the you all should know, most of which isn't actually do know. It eventually becomes clear that Delphius, the Emberworms, and Halthothiask are all from other worlds. Delphius explains that the Emberworms have invaded many worlds, and their motives are largely inscrutable to Delphius and were to Haltgothiask as well. However, one thing is clear: they leave chaos in their wake, and the civilizations of the worlds they encounter eventually collapse. Halgothiask's own world took several thousand years to fall into such oblivion. Halgothiask came here to try and stop their invasion of your world. 
 
@@ -62,6 +62,7 @@ Delphius says you are welcome to take Halgothiask's equipment. He possesses some
 
 Though it takes some questioning to make sense of what they're saying, it eventually becomes clear that all of you, through your transformation in the rift to another world, have become "effectively immortal". Upon your death you will, as Delphus puts it, "respawn". The curse of this re-spawning however, is your gradual descent into madness. Delphius warns that Sam has already run into some troubles on this front. The circlet of Ith'ko will at least partially protect the wearer, and anyone near them, from this madness, granting you the ability to retain your mind from re-spawn to re-spawn. Roshi places the circlet on his head, and it burrows into the surface of his skill. (Delphius explains that it can be removed, but will cause some pain in the process).
 
-With experimentation, Halgothiask's sword appears to be directing you somewhere: its runes glow when the sword points a particular direction, and when pointed properly, the bearer can feel a high frequency vibration.
-
 Delphius says they would like to join you on your travels. They're expectations for your upcoming journey and your own heroism appears somewhat optimistic, but they seem to accept everyone's hesitance at this prediction. 
+
+With experimentation, FuzzySprinkles finds that Halgothiask's sword appears to be directing him somewhere: its runes glow more intensly when the sword is pointed roughly in a particular direction, and when at the center of this direction, the Sprinkles can feel a high frequency vibration.
+
