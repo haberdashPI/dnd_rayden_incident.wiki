@@ -62,7 +62,20 @@ Delphius says you are welcome to take Halgothiask's equipment. He possesses some
 
 Though it takes some questioning to make sense of what they're saying, it eventually becomes clear that all of you, through your transformation in the rift to another world, have become "effectively immortal". Upon your death you will, as Delphus puts it, "respawn". The curse of this re-spawning however, is your gradual descent into madness. Delphius warns that Sam has already run into some troubles on this front. The circlet of Ith'ko will at least partially protect the wearer, and anyone near them, from this madness, granting you the ability to retain your mind from re-spawn to re-spawn. Roshi places the circlet on his head, and it burrows into the surface of his skill. (Delphius explains that it can be removed, but will cause some pain in the process).
 
-Delphius says they would like to join you on your travels. They're expectations for your upcoming journey and your own heroism appears somewhat optimistic, but they seem to accept everyone's hesitance at this prediction. 
+Delphius warns against testing your newfound immortality; there are still risks they warn. Delphius says they would like to join you on your travels. They're expectations for your upcoming journey and your own heroism appears somewhat optimistic, but they seem to accept everyone's hesitance at this prediction. 
 
-With experimentation, FuzzySprinkles finds that Halgothiask's sword appears to be directing him somewhere: its runes glow more intensly when the sword is pointed roughly in a particular direction, and when at the center of this direction, the Sprinkles can feel a high frequency vibration.
+### The search for Sam's family continues
+
+After finding Delphius you continue your way through the cave, in search of Sam's family. You pass an odd string of lights and patterns against the wall in a vine-like shape: Gilbert seems to think it is quite dangerous, and notices a resemblance to the patterns at the edge of the rift. You all avoid approaching it.
+
+An unusual tree-like plant in the middle of the cave speaks to you. It says it would like to hear your stories, and hold the memory of your lives in its mind. It tell you its own story: it was once a grub and then a giant worm, violent stages of its life. It then transformed into this tree, a peaceful stage. It says it is sad you killed its children, but understands your choice—after all, it says, they would have eaten you had you not.
+
+Winding your way further through the cave you manage to avoid being eaton by another giant frog and a carnivorous sod hiding in the ground.
+
+Squeezing your way through several narrow passages, you reach a large hole in leading lower into the cave. A small colony of intelligent cochroach-like bugs requests your assistance in lifting a rock and rewards you with a cockroach-sized medal and a promise to warn you of anyone who enters the cave, should that be of use.
+
+### The large underground cavern.
+
+
+later: With experimentation, FuzzySprinkles finds that Halgothiask's sword appears to be directing him somewhere: its runes glow more intensly when the sword is pointed roughly in a particular direction, and when at the center of this direction, the Sprinkles can feel a high frequency vibration.
 
