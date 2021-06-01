@@ -74,7 +74,7 @@ Winding your way further through the cave you manage to avoid being eaton by ano
 
 Squeezing your way through several narrow passages, you reach a large hole leading lower into the cave. A small colony of intelligent cochroach-like bugs requests your assistance in lifting a rock and rewards you with a cockroach-sized medal and a promise to warn you of anyone who enters the cave, should that be of use.
 
-### The large underground cavern.
+### The large underground cavern
 
 As you head lower into the cave, the area opens up until you are in a massive underground cavern, hundreds of feet up, and miles across. The ecosystem returns to plants and creatures that are more familiar to you. Sam's family is waiting here, a little worried, but mostly glad to see all of you. Lasswyn creates a short production, with some help, to tell the tale of your journey into and through the cave. Delphius, with Lasswyn's assistance, creatures their own story of the battle between Halgothiask and the Emberworm. It is clear from their depiction that the Emberworm is not only physically overpowering, but has more subtle capabilities as well, such as magic that confuses and deceives the mind. 
 
