@@ -76,9 +76,9 @@ Squeezing your way through several narrow passages, you reach a large hole leadi
 
 ### The large underground cavern
 
-As you head lower into the cave, the area opens up until you are in a massive underground cavern, hundreds of feet up, and miles across. The ecosystem returns to plants and creatures that are more familiar to you. Sam's family is waiting here, a little worried, but mostly glad to see all of you. Lasswyn creates a short production, with some help, to tell the tale of your journey into and through the cave. Delphius, with Lasswyn's assistance, creatures their own story of the battle between Halgothiask and the Emberworm. It is clear from their depiction that the Emberworm is not only physically overpowering, but has more subtle capabilities as well, such as magic that confuses and deceives the mind. 
+As you head lower into the cave, the area opens up until you are in a massive underground cavern, hundreds of feet up, and miles across. The ecosystem returns to plants and creatures that are more familiar to you. Sam's family is waiting here, a little worried, but mostly glad to see all of you. Lasswyn creates a short production, with some help, to tell the tale of your journey into and through the cave. Delphius, with Lasswyn's assistance, creates their own play of the battle between Halgothiask and the Emberworm. It is clear from their depiction that the Emberworm is not only physically overpowering, but has more subtle capabilities as well, such as magic that confuses and deceives the mind. 
 
-With experimentation, FuzzySprinkles finds that Halgothiask's sword appears to be directing him somewhere: its runes glow more intensly when the sword is pointed roughly in a particular direction, and when at the center of this direction, the Sprinkles can feel a high frequency vibration.
+With experimentation, FuzzySprinkles finds that Halgothiask's sword appears to be directing him somewhere: its runes glow more intensely when the sword is pointed roughly in a particular direction, and when at the center of this direction, the Sprinkles can feel a high frequency vibration.
 
 You all rest and recover from your journey.
 
