@@ -64,18 +64,22 @@ Though it takes some questioning to make sense of what they're saying, it eventu
 
 Delphius warns against testing your newfound immortality; there are still risks they warn. Delphius says they would like to join you on your travels. They're expectations for your upcoming journey and your own heroism appears somewhat optimistic, but they seem to accept everyone's hesitance at this prediction. 
 
-### The search for Sam's family continues
+### The search for Sam's family concludes
 
 After finding Delphius you continue your way through the cave, in search of Sam's family. You pass an odd string of lights and patterns against the wall in a vine-like shape: Gilbert seems to think it is quite dangerous, and notices a resemblance to the patterns at the edge of the rift. You all avoid approaching it.
 
 An unusual tree-like plant in the middle of the cave speaks to you. It says it would like to hear your stories, and hold the memory of your lives in its mind. It tell you its own story: it was once a grub and then a giant worm, violent stages of its life. It then transformed into this tree, a peaceful stage. It says it is sad you killed its children, but understands your choice—after all, it says, they would have eaten you had you not.
 
-Winding your way further through the cave you manage to avoid being eaton by another giant frog and a carnivorous sod hiding in the ground.
+Winding your way further through the cave you manage to avoid being eaton by another giant frog and a carnivorous sod hiding in the moss on the ground.
 
-Squeezing your way through several narrow passages, you reach a large hole in leading lower into the cave. A small colony of intelligent cochroach-like bugs requests your assistance in lifting a rock and rewards you with a cockroach-sized medal and a promise to warn you of anyone who enters the cave, should that be of use.
+Squeezing your way through several narrow passages, you reach a large hole leading lower into the cave. A small colony of intelligent cochroach-like bugs requests your assistance in lifting a rock and rewards you with a cockroach-sized medal and a promise to warn you of anyone who enters the cave, should that be of use.
 
 ### The large underground cavern.
 
+As you head lower into the cave, the area opens up until you are in a massive underground cavern, hundreds of feet up, and miles across. The ecosystem returns to plants and creatures that are more familiar to you. Sam's family is waiting here, a little worried, but mostly glad to see all of you. Lasswyn creates a short production, with some help, to tell the tale of your journey into and through the cave. Delphius, with Lasswyn's assistance, creatures their own story of the battle between Halgothiask and the Emberworm. It is clear from their depiction that the Emberworm is not only physically overpowering, but has more subtle capabilities as well, such as magic that confuses and deceives the mind. 
 
-later: With experimentation, FuzzySprinkles finds that Halgothiask's sword appears to be directing him somewhere: its runes glow more intensly when the sword is pointed roughly in a particular direction, and when at the center of this direction, the Sprinkles can feel a high frequency vibration.
+With experimentation, FuzzySprinkles finds that Halgothiask's sword appears to be directing him somewhere: its runes glow more intensly when the sword is pointed roughly in a particular direction, and when at the center of this direction, the Sprinkles can feel a high frequency vibration.
+
+You all rest and recover from your journey.
+
 
