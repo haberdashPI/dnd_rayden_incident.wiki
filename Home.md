@@ -28,7 +28,7 @@ FuzzySprinkls reports a worm 100-150ft in length, with the diameter of a house, 
 
 And now, you stand in front of a cave. With the toll you took from the agents of Isren, and the exhaustion you feel, it had *better* be safe in there.
 
-### A rest in a not very-safe cave
+### A rest in a not-very-safe cave
 
 Arriving at a dark hole in the ground, surrounded by a fantastic forest filled with what appear to be fairies, and more of those strange enormous mushrooms, things do not seem quite right. Sam appears concerned about the changes in the forest, and rushes headlong into the cave. You all decide to follow him onwards. A trail of green slime leads into the cave. The sounds of the screams of the strange, enormous worm begin to emerge from deep within, and then a large collapse of rock and earth blocks everyone in.
 
