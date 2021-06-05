@@ -1,0 +1,1 @@
+This mysterious circlet protects the wearer from the most dangerous effects of re-spawning, making the wearer and anyone nearby who has been touched by the rift "effectively immortal". So [[Delphius]] claims. 
