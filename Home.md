@@ -82,4 +82,20 @@ With experimentation, FuzzySprinkles finds that Halgothiask's sword appears to b
 
 You all rest and recover from your journey.
 
+### What do we do now?
+
+Everyone rests. Sam appears to come out of whatever internal mental world he was in before, as do Gunther and Roshi. You now find yourselves with more time than you have in a few weeks. This is your first moment to really pause and think about your situation. Where are you headed next? What are you going to do? Once everyone's recovered you have some decisions to make. You catch everyone up on the days events.
+
+Sam, Wilma (Sam's wife), Delphius and Willis all have ideas about how to proceed. The other adult members of Sam's home defer to Wilma and Sam (there are 9 total members of Sam's household, Wilma, three adult hands, and five young children).
+
+**Sam**: "Before we can consider anything else we need a place to return where we can be safe. I can see why you all might think this cave might not be the right spot, but if it isn't here, we need to find somewhere else to hide. I think it is the right place though: after learning what Delphius knows about the floaters, I think we're well placed. I know the plant-life in this area, we can live off the mushrooms and some of the mosses down here for at least a month or two while we establish some more systematic crops." (Roshi's confirms that Sam is right about the ability to live off the plant-life in the area).
+
+**Wilma**: "I think Sam is right about finding a safe place, not all of us here can avoid being eaten by strange monsters from another world. I'm not so sure about this cave though. If you all are up to the task I think you should search for another one that doesn't have quite so many poorly understood creatures."
+
+**Delphius**: "Well... Wilma may see them as poorly understood, but I have had plenty experience with the animals you've met, and I agree that you should be pretty safe here. *But* the more important thing is this: you need to explore the riftworld. Find a portal and go into it. Learn more about the invasion of the riftworld into yours. You are in as good a position to do that as anyone else in this world. With the circlet of Ith'ko, you're this lands best chance to learn more about what is happening. You should be *BRAVE*" (at this Delphius twirls around up into the air, then returns to where they were sitting on the stones) ". Excuse me, sorry, that was excessive." (They adjust their long, colorful hair before continuing). "But... I understand if you're not ready for that yet. I know it's *scary*."
+
+**Willis**: Your youngest companion speaks up. This time his voice is in all of your heads at once (you didn't know he could do that). "We will not be safe in this cave. Nor anywhere else. If what Delphius says is really true, that we will respawn if killed, then we should be willing to take the risks necessary to learn more of our situation. I don't think the... riftworld, as Delphius calls it, is the right place to start doing that. Whatever is happening here, our current problems have more to do with the Duke and the fools back in Hovran who decided we should be killed for a hapless encounter with this riftworld. We should capture an agent of the Duke and interrogate him. Why do they want to capture us?"
+
+**Delphius**: (They turn, startled by this speech). "Well! My precocious boy, you are *very*... thoughtful." 
+
 
