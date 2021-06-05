@@ -50,7 +50,7 @@ This cavern is much larger, the walls of the cave rise well above your head up s
 
 It is not long after your entry into this cavern when several of those grubs drop from the ceiling at once and quickly chew their way into parts of Gunther, Fuzzy Sprinkles and Roshi. This abrubt burst of violence sends the floaters into a frenzy and they join you in fighting the grubs (though some begin to move closer towards the stragglers of your company as well). With the floaters' help, and Willis's first entry into the fray of combat, you all manage to keep the grubs from eating anyone. 
 
-Before the fight can conclude, Gunther suffers another hit from one of the mushrooms, taking him out of commission for a while. You find a whole host of eggs, which appear to contain the grubs you've been fighting. Roshi sets the entire lot of them on fire, and you hear an unsettling chorus of screams.
+Before the fight can conclude, Gunther suffers another hit from one of the mushrooms, taking him out of commission for a while. Once they grubs are defeated, you find a whole host of eggs, which appear to contain more of the grubs. Roshi sets the entire lot of them on fire, and you hear an unsettling chorus of screams.
 
 ### A new ally?
 
