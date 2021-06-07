@@ -98,6 +98,4 @@ Sam, Wilma (Sam's wife), Delphius and Willis all have ideas about how to proceed
 
 **Delphius**: (They turn, startled by this speech). "Well! My precocious boy, you are *very*... thoughtful." 
 
-#### Lasswyn:
-
-Lasswin agrees with Sam.  We need a rest, to regroup and make a safe place.  This cave is as safe as anything we've found recently and we don't know what else is out there.  We could all use someplace we can call home for awhile.  We can take turns on guard duty and go in groups to explore the area more.  If we find someplace clearly better maybe we can move, but for now we need a basecamp.  Let's create some shelter, hiding places, and start figuring out food.
+**Lasswyn**: Lasswin agrees with Sam.  We need a rest, to regroup and make a safe place.  This cave is as safe as anything we've found recently and we don't know what else is out there.  We could all use someplace we can call home for awhile.  We can take turns on guard duty and go in groups to explore the area more.  If we find someplace clearly better maybe we can move, but for now we need a basecamp.  Let's create some shelter, hiding places, and start figuring out food.
