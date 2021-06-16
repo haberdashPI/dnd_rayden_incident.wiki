@@ -30,7 +30,7 @@ NOTE: anyone else who has thoughts on where to head next, feel free to add them 
 
 It's decided that, for now, the refugees of Hovran will establish an initial camp here in the cavern. Wilma has a concerned look on her face at the choice but speaks no further. What to do from there will be decided later.
 
-While the rest of folks are busy with matters near the camp, Gilbert, Fuzzy Sprinkles, Willis and Delphius head out on an expedition to explore the large cavern you all find yourselves in. The rest stay back to establish the initial camp.
+While the rest of folks are busy with matters near the camp, Gilbert, Fuzzy Sprinkles, Willis and Delphius head out on an expedition to explore the large cavern you all find yourselves in. 
 
 The expedition starts by following the direction of Sprinkle's sword, which leads them around a small lake with a lot of large fish and some pretty vines and then up into a darker region of the cavern. Exploring along the walls in this area, they run into a mother bear, who they fight, returning to the camp with her cubs. They find an area of iron ore (might be useful to mine at some point, if you all stay in the cavern) and evidence of some past inhabitants (bodies) along with a map of some of the upper cavern and an X marking a spot on the map (no description). They find a man made hole in the cavern later. At the X on the map, they find evidence of an explosion from some machine.
 
