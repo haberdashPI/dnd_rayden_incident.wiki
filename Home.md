@@ -23,3 +23,19 @@ Sam, Wilma (Sam's wife), Delphius and Willis all have ideas about how to proceed
 **Delphius**: (They turn, startled by this speech). "Well! My precocious boy, you are *very*... thoughtful." 
 
 **Lasswyn**: Lasswin agrees with Sam.  We need a rest, to regroup and make a safe place.  This cave is as safe as anything we've found recently and we don't know what else is out there.  We could all use someplace we can call home for awhile.  We can take turns on guard duty and go in groups to explore the area more.  If we find someplace clearly better maybe we can move, but for now we need a basecamp.  Let's create some shelter, hiding places, and start figuring out food.
+
+NOTE: anyone else who has thoughts on where to head next, feel free to add them here. (For convenience during Game 4, an initial decision was "made" by everyone to stay and make a camp; a different decision can be made next game if the absent players have different thoughts on what to do next).
+
+### Some cave exploration
+
+It's decided that, for now, the refugees of Hovran will establish an initial camp here in the cavern. Wilma has a concerned look on her face at the choice but speaks no further. What to do from there will be decided later.
+
+While the rest of folks are busy with matters near the camp, Gilbert, Fuzzy Sprinkles, Willis and Delphius head out on an expedition to explore the large cavern you all find yourselves in. The rest stay back to establish the initial camp.
+
+The expedition starts by following the direction of Sprinkle's sword, which leads them around a small lake with a lot of large fish and some pretty vines and then up into a darker region of the cavern. Exploring along the walls in this area, they run into a mother bear, who they fight, returning to the camp with her cubs. They find an area of iron ore (might be useful to mine at some point, if you all stay in the cavern) and evidence of some past inhabitants (bodies) along with a map of some of the upper cavern and an X marking a spot on the map (no description). They find a man made hole in the cavern later. At the X on the map, they find evidence of an explosion from some machine.
+
+Along the way the expedition also learns that there are a few elemental spirits of ancestors (Urtha, a water spirit, and Gil a stone spirit). Each is held within a small composite of material (a glowing ball of water, and a glowing rock). With some discussion it becomes clear that, though they have memories from centuries ago, they only become aware and conscious recently, in the past few weeks. Delphius has not seen anything like this from the rift. The two spirits both beg Gilbert and Fuzzy Sprinkle's to release them to the surface and put them somewhere they can be cared for. The expedition instead decides to bring them back to the camp with them.
+
+### An unfortunate exchange with the Yubratha
+
+TODO
