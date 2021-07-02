@@ -24,7 +24,7 @@ Sam, Wilma (Sam's wife), Delphius and Willis all have ideas about how to proceed
 
 **Lasswyn**: Lasswin agrees with Sam.  We need a rest, to regroup and make a safe place.  This cave is as safe as anything we've found recently and we don't know what else is out there.  We could all use someplace we can call home for awhile.  We can take turns on guard duty and go in groups to explore the area more.  If we find someplace clearly better maybe we can move, but for now we need a basecamp.  Let's create some shelter, hiding places, and start figuring out food.
 
-NOTE: anyone else who has thoughts on where to head next, feel free to add them here. (For convenience during Game 4, an initial decision was "made" by everyone to stay and make a camp; a different decision can be made next game if the absent players have different thoughts on what to do next).
+NOTE: anyone else who has thoughts on where to head next, feel free to add them here. (For convenience during Game 4, an initial decision was "made" by everyone to stay and make a camp; a final discussion about your plans can be made for Game 5 if need be).
 
 ### Some cave exploration
 
