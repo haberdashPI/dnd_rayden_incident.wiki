@@ -1,0 +1,1 @@
+The Yubratha are a local ethnicity in the area surrounding Hovran that live off the land. They make frequent raids for food and supplies, and in large groups they will kill to get what they need if necessary. They seem to care little for the life or well being of Isren's citizens.
