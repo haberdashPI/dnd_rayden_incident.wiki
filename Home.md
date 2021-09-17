@@ -4,5 +4,5 @@ This is the wiki for the Rayden Incident D&D campaign. To edit this wiki, which 
 
 ## The Story So Far
 
-[[Part 1 - A journey into a cave]]
-[[Part 2 - Making your new home a little safer]]
+- [[Part 1 - A journey into a cave]]
+- [[Part 2 - Making your new home a little safer]]
