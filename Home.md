@@ -8,7 +8,7 @@ This is the wiki for the Rayden Incident D&D campaign. To edit this wiki, which 
 
 ### What do we do now?
 
-Everyone rests. Sam appears to come out of whatever internal mental world he was in before, as do Gunther and Roshi. You now find yourselves with more time than you have in a few weeks. This is your first moment to really pause and think about your situation. Where are you headed next? What are you going to do? Once everyone's recovered you have some decisions to make. You catch everyone up on the days events.
+Everyone rests. Sam appears to come out of whatever internal mental world he was in before, as do Gunter and Roshi. You now find yourselves with more time than you have in a few weeks. This is your first moment to really pause and think about your situation. Where are you headed next? What are you going to do? Once everyone's recovered you have some decisions to make. You catch everyone up on the days events.
 
 Sam, Wilma (Sam's wife), Delphius and Willis all have ideas about how to proceed. The other adult members of Sam's home defer to Wilma and Sam (there are 9 total members of Sam's household, Wilma, three adult hands, and five young children).
 
@@ -42,6 +42,22 @@ Along the way the expedition also learns that there are a few elemental spirits 
 
 ### An unfortunate exchange with the Yubratha
 
-On their way back towards camp the expedition encounters a group of the [[Yubratha]], who aim to take the group by surprise from the darkness. A tense combat in partial darkness ensues, and Delphius's light goes out (it is not clear what happens to them after that). Willis is taken hostage, by the final standing Yubratha, forcing Sprinkles and Gunther to agree to leave the cavern and "never come back; this cave is *ours*". Willis is set free when they reach the exit in this area. After resting they return to the entrance to see if they can take down the final Yubratha, but Gunther sees indications that a possible trap has been laid for them (some rocks have been moved around, and he spots an outline of a face that quickly hides behind a rock).
+On their way back towards camp the expedition encounters a group of the [[Yubratha]], who aim to take the group by surprise from the darkness. A tense combat in partial darkness ensues, and Delphius's light goes out (it is not clear what happens to them after that). Willis is taken hostage, by the final standing Yubratha, forcing Sprinkles and Gilbert to agree to leave the cavern and "never come back; this cave is *ours*". Willis is set free when they reach the exit in this area. After resting they return to the entrance to see if they can take down the final Yubratha, but Gilbert sees indications that a possible trap has been laid for them (some rocks have been moved around, and he spots an outline of a face that quickly hides behind a rock).
 
-Navigation skills among the group are limited but with Willis's memory the three aim to find their way back to the original entrance to the cave. Along the way Gunther gets his ropes from the ravine back, and they see smoke coming from some sort of encampment on the other side of the ravine. Reaching the other entrance, the plan is for Sprinkles to slip through the rubble to reach the others and let them know what's happened. Willis and Gunther will return to the other entrance, and so hopefully the entire group can attack from both sides.
+Navigation skills among the group are limited but with Willis's memory the three aim to find their way back to the original entrance to the cave. Along the way Gilbert gets his ropes from the ravine back, and they see smoke coming from some sort of encampment on the other side of the ravine. Reaching the other entrance, the plan is for Sprinkles to slip through the rubble to reach the others and let them know what's happened. Willis and Gilbert will return to the other entrance, and so hopefully the entire group can attack from both sides.
+
+### Defending your new Home
+
+Sprinkles reaches the rest of the Hovran exiles and they head off towards the new exit that the exploration revealed. Gilbert and Willis wait on the other side. The original Yubratha and two others are driven away from the cave, and they flee into the forest. During the exchange Lasswyn notices two other figures that approached and then retreat; one much larger than a human. There is no sign of the two when the group reaches the spot they were hiding.
+
+Cave exploration resumes, and the party finds a friendly carnivorous plant that provides some sort of restorative energy just by sitting close to it for long enough. Some of the strange plant-life from the upper regions of the cavern seem to be making there way down here. There is another abandoned camp lower down in the cavern, and a friendly beautiful bird with an unusual call. The bird follows you all, sitting on Lasswyn's shoulder.
+
+You've explored a lot of cavern at this point, but there are still several unexplored passages. There could be a lot more cave... who knows how far it goes?
+
+On your return to the camp, Gunther spots movement that looks like the larger creature seen in the distance earlier. You approach and engaged with a group of Yubratha and a Bear who seems to be controlled by them. Roshi manages to extract the bear from their control by breaking the necklace around its neck. The same Yubrtha who seems to control the bear also has a powerful bite. The Yubratha surrender, and the bear eats one of them alive in front of everyone before running away, leaving two alive. The one with a powerful bite seems unreasonably aggressive, even after catpured, and the other, name Havran, tells the party of a strange illness taking over his tribe leading to the aggression seen in the other. They are in charge and commanded by Kuthuyuana, who seems to have the illness as well. She has been setting a very aggressive stance for the tribe, and Havran is worried about the safety of his people. He asks for help in ousting Kuthuyana. 
+
+You discuss a few strategies for ousting Kuthuyana: they do seem to be the clear and present threat, and maybe Havran can help provide some advantage (through deception?).
+
+With the threat gone for the moment however, everyone decides to rest and recover for a bit, and spend time honing your skills. A mostly uneventful week passes. 
+
+
