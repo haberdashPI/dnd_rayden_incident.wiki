@@ -19,6 +19,19 @@ As you are approaching the air spirit you find a long string of tiny rocks lined
 
 The rock monsters are impressively durable and it becomes clear that it is very possible they will smash everyone to a pulp. Lasswyn, Willis, Havran and Delphius flee the scene as the remaining combatants fall to the ground and become pulp between rock fist and ground. 
 
-Based on Delphius's experience of re-spawning, Lasswyn and the others being to travel to the rift that opened in Hovran to recover the others. Havren (the Yubratha) guides the others through the forest and helps to find safe places to rest along the way. Along the way there are several emberworms that fly by, heading roughly in the direction of Hovran. 
+### Respawning at the Rift.
 
-The survivors reach the rift and await the return of their friends.
+Based on Delphius's experience of re-spawning with Halgothiask, Lasswyn and the other survivors begin to travel to the rift that opened in Hovran to recover the others. Havren (the Yubratha) guides the others through the forest and helps to find safe places to rest along the way. Along the way there are several Emberworms that fly by, heading roughly in the direction of Hovran. 
+
+The survivors reach the rift and await the return of their friends. While waiting, there are signs of out-of-control animated objects running amuck. An empty cart chasing some villagers. A battle with several of warriors of Lord Vimey (the local Baron) fighting off pitchforks. An armed mob accompanied by several knights travels towards the mines, and returns greatly diminished in number, with one surviving knight. 
+
+The re-spawned reach the rift. For those re-spawning, the experience is disorienting and mind bending. None of you remember much of the last few minutes of your death, though the strange dream-like state you find yourself in, unable to quite control your odd mindless walk through the riftworld, seems to include various moments from your last few painful moments alive. Lasswyn, Willis, Delphius and Havren lead the disoriented and mentally pliant re-spawned back towards the cave. With Havren knowing paths that keep you mostly out of sight, the travel is relatively uneventful. 
+
+### A new encampment of Duke Isren's agents
+
+Upon returning to the cave, it becomes clear that a new encampment of Duke Isren's agents has been established on this side of the cave, blocking the way in. Delphius scouts the area a little and and finds no obvious alternative entrance. 
+
+There is some discussion of various strategies for dealing with the agents. There's some thought that maybe they could become allies. There is some agreement that there needs to be some longer-term plan; exploring around in the forrest a bunch seems like it might just lead to repeated re-spawning. 
+
+Lasswyn and Delphius spy on the camp. Lasswyn learns that the Duke is hunting down the transformed because "they are quite valuable", and is bringing them back to the capital, far to the south. There are three other transformed locked up in cages at the camp. Lasswyn leaves the hint that something is afoot in Hovran. 
+
