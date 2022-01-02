@@ -52,3 +52,4 @@
 
 # House Rules
 - [[Character Creation]]
+- [[Injury]]
