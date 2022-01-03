@@ -6,4 +6,6 @@
 - Once you fall unconcious you make death saves to stabalize as per the normal rules.
 - When you stabilize, you immediately regain 1 hp (so Spare the Dying heals 1 hp if you are at 0).
 
-- Lingering enjuries are tracked by Exhaustion. These levels are restored by healing up to half your HP.
+- Lingering injuries are tracked by Lingering injuries track. They count as levels of exhaustion and stack with any other exhaustion.
+- Lingering injuries can be removed by restoring half of your hit points
+- Reaching a stacked total of 6 exhaustion (normal and lingering injury combined) will kill you.
