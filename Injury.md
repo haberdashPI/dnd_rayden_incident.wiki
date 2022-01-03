@@ -2,6 +2,7 @@
 - When you drop to 0 hp, you make a Con save. If you fail, then you suffer an injury. Otherwise, nothing at all negative happens--you continue to fight, but you make death saves at the start of each of your turns.
 - Any time you take damage while at 0 hp, you make another Con save against an injury.
 - The DC for this Con save is equal to the amount of damage you sustained.
+- These rules apply to PCs and important NPCs only
 
 ## Saves to stay conscious / stay alive
 - If you fail 3 death saves, you fall unconscious, and are not stabilized. Succeed on 3 and you stabilize. A nat 20 stabilizes you immediately.
