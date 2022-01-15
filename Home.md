@@ -113,12 +113,13 @@ It indicates that you can always change your mind, and then it leaves you with o
 
 With the information the whirlpool wants you are able to easily pass it and reach a small library and in there you find Moravlian. He is of Halgothiasks race (Therolesian). 
 
-Moravlian says he can explain as much as he is able while he is still alive, but he has little time left. "Ask what questions you wish of me".
+Moralvian says he can explain as much as he is able while he is still alive, but he has little time left. "Ask what questions you wish of me".
 
 You learn:
 
-- The echos of Therolesian people occur throughout the riftworld, if you follow them you can find a way to close the rifts.
-- Moralvian warns that even those transformed who appear to be allies can betray at the worst moment: this is how the Therolesian have come to be nearly extinct. (There are just the one baby the part has, and two others, still in this building; he asks you to take them).
+- The echos of Therolesian people occur throughout the riftworld, if you follow them you can find a way to close the rifts. 
+- The riftworld is probably still too dangerous for you, from Moralvian's judgement.
+- Even those transformed who appear to be allies can betray at the worst moment: this is how the Therolesian have come to be nearly extinct. (There are just the one baby the part has, and two others, still in this building; he asks you to take them).
 - He gives you a ring, which you can use to make sense of the books on these shelves.
 - The riftworms are not a single mindless group: they have different plans and intentions, and some are not hostile. It could be worth speaking to some of them (but it's hard to know before-hand which... there's great risk). Moralvian believes this is important, but notes that it was a controversial belief among the Therolesians.
 - This building was a vessel that traveled between worlds
