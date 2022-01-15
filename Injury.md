@@ -11,5 +11,5 @@
 
 ## Tracking Injuries
 - Lingering injuries are tracked by Lingering injuries track. They count as levels of exhaustion and stack with any other exhaustion.
-- Lingering injuries can be removed by restoring half of your hit points
+- (For the transformed only): Lingering injuries can be removed by restoring half of your hit points
 - Reaching a stacked total of 6 exhaustion (normal and lingering injury combined) will kill you.
