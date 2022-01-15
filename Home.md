@@ -119,8 +119,8 @@ You learn:
 
 - The echos of Therolesian people occur throughout the riftworld, if you follow them you can find a way to close the rifts. 
 - The riftworld is probably still too dangerous for you, from Moralvian's judgement.
-- Even those transformed who appear to be allies can betray at the worst moment: this is how the Therolesian have come to be nearly extinct. (There are just the one baby the part has, and two others, still in this building; he asks you to take them).
-- He gives you a ring, which you can use to make sense of the books on these shelves.
+- There are just a few Therolesian's left: just the one baby you have, and two others babies, still in this building; he asks you to take them).
+- Even those transformed who appear to be allies can betray at the worst moment: this is how the Therolesian have come to be nearly extinct. - He gives you a ring, which you can use to make sense of the books on these shelves.
 - The riftworms are not a single mindless group: they have different plans and intentions, and some are not hostile. It could be worth speaking to some of them (but it's hard to know before-hand which... there's great risk). Moralvian believes this is important, but notes that it was a controversial belief among the Therolesians.
 - This building was a vessel that traveled between worlds
 
