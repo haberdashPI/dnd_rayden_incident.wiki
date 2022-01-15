@@ -77,7 +77,7 @@ To your eyes, it looks like one of Halgothiask's race: grey pebbly skin covers h
 
 On his body you find a small metal trinket: it has an intricate shape of interlocking rings and gears, and it's shape perfectly fits in a hole at the bottom of the Sword of Halgothiask. A rift to another place opens before you. Delphius speaks in an unusual, deeper voice, claiming to be the sword, who asks you to bring him back to his people, somewhere inside this rift. The rift should stay open, the sword explains.
 
-# Through the Rift
+### Through the Rift
 
 You follow the sword through the rift and begin to explore the strange, metallic building inside. There are devices you do not understand, and it quickly becomes clear that part of the riftworld has invaded this place. It is swarming with strange, and dangerous creatures.
 
