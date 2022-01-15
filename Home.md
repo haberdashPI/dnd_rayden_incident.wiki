@@ -85,21 +85,42 @@ You face a variety of dangers as you explore the area: giant cockroaches that su
 
 The sword eventually directs you to a living whirlpool in the water who is looking for their child. The whirlpool asks you to find a talking tree: it will know where the child is. You decide to help the whirlpool rather than test your ability to fight your way through it (where the sword wishes to go).
 
-You encounter a strange plant like entity in the ceiling that bonds with you and shifts your emotions. Harming it harms those who have bonded with it; Gilbert acts quickly to kill it before things get out of hand, though Artz suffers badly from the attack.
+You encounter a strange plant-like entity in the ceiling that bonds with you and shifts your emotions. Harming it harms those who have bonded with it; Gilbert acts quickly to kill it before things get out of hand, though Artz suffers badly from the attack.
 
-At this point Delphius brings those who did not recover from the explosion into the rift as well and you all join together to search for the tree. You find what appears to be a baby of Halgothiask's race.
+At this point Delphius brings the rest of you, who did not recover from the explosion as quickly, into the rift as well and you all join together to search for the tree. You find what appears to be a baby of Halgothiask's race.
 
 You search blindly, struggling to survive in this strange place. As you rest, you hear the screams of cockroaches: being eaten by... something in the dark. You choose to avoid the area in your future travels. One of you sees a transparent figure in the dark: one of Halgothiask's kind, but it disappears quickly. 
 
+You learn that your exit from this place has been closed up. It is not clear how you will get out now.
+
 ### Speaking to the tree
 
-Willis eventually suggests you follow the tree grubs, since that is probably where a talking tree will be (the grubs are an earlier lifecycle of the trees). It tells you that you can inform the whirlpool that their child is in the central district. 
+Willis eventually suggests you follow the tree grubs, since that is probably where a talking tree will be (the grubs are an earlier lifecycle of the trees). At this point though, the idea helps little, it seems, though you do manage to find the tree.
+
+When you reach the talking tree, it tells you that you can inform the whirlpool that their child is in the central district. 
 
 However, it says that it would love to travel with you, and help you on your journey. Teach what it can. It speaks ominously of your own nature: "oh, you believe you are human?". It seems amused by what it says are your mis-understandings. "You should learn more!". 
 
 Delphius speaks up in this moment, says the trees are not to be trusted, and that if you decide to bring along the tree, they will leave you. The sword feels the same way as Delphius. You must choose between the advice of Delphius and the aid of the Sword or the advice of the tree. 
 
+Both the tree and the sword promise that they can return you to your home. (The sword by be returned to the place it wishes to be, and the tree at any time).
+
 All of you are uncertain, and decide to cast a vote. The vote is close (NOTE: record your votes here if you'd like, and any reasoning you want to give), but it's decided that you will leave the tree here. 
 
-It indicates that you can always change your mind and leaves you with one final bit of information: "my children may still try to hurt you (as they did before), but if I come with you, they will leave you alone".
+It indicates that you can always change your mind, and then it leaves you with one final bit of information: "my children may still try to hurt you (as they did before), but if I come with you, they will leave you alone".
 
+### Speaking to Moralvian
+
+With the information the whirlpool wants you are able to easily pass it and reach a small library and in there you find Moravlian. He is of Halgothiasks race (Therolesian). 
+
+Moravlian says he can explain as much as he is able while he is still alive, but he has little time left. "Ask what questions you wish of me".
+
+You learn:
+
+- The echos of Therolesian people occur throughout the riftworld, if you follow them you can find a way to close the rifts.
+- Moralvian warns that even those transformed who appear to be allies can betray at the worst moment: this is how the Therolesian have come to be nearly extinct. (There are just the one baby the part has, and two others, still in this building; he asks you to take them).
+- He gives you a ring, which you can use to make sense of the books on these shelves.
+- The riftworms are not a single mindless group: they have different plans and intentions, and some are not hostile. It could be worth speaking to some of them (but it's hard to know before-hand which... there's great risk). Moralvian believes this is important, but notes that it was a controversial belief among the Therolesians.
+- This building was a vessel that traveled between worlds
+
+There are books here about history, technology, theater, and others. You manage to get them all.
