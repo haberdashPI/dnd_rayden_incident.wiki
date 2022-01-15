@@ -124,4 +124,6 @@ You learn:
 - The riftworms are not a single mindless group: they have different plans and intentions, and some are not hostile. It could be worth speaking to some of them (but it's hard to know before-hand which... there's great risk). Moralvian believes this is important, but notes that it was a controversial belief among the Therolesians.
 - This building was a vessel that traveled between worlds
 
+NOTE: it's possible I've left something off this list, if anyone remembers anything else I told you, let me know!!
+
 There are books here about history, technology, theater, and others. You manage to get them all.
