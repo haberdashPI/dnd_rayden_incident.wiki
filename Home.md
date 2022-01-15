@@ -47,8 +47,41 @@ The plan to scare away the soldiers seems to goes well at first. The soldiers ar
 
 You rescue three other transformed who decide to take shelter in the cave with you. Gildon, Bilden and Ramon: Gildon talks for the three of them, and seems friendly enough. Roman remains alseep and hovering above the ground throughout. They come from the small town of Amis just south of the forest you're in.
 
-An interrogation of Sir Bedish does not seem to help too much. Willis seems to think much of what he tells Lasswyn are lies, claiming some power to read minds occasionally. It's decided he will be held captive for now. 
+An interrogation of Sir Bedish does not seem to help too much. Willis seems to think much of what Bedish tells Lasswyn are lies, claiming some power to read minds occasionally. It's decided he will be held captive for now. 
 
 ### Following the Sword of Halgothiask
 
-Some debate ensues about what to do now, and it's decided that for now you will all follow the sword and see where it leads you...
+Some debate ensues about what to do now, and it's decided that for now you will all follow the sword and see where it leads you... "it's interesting".
+
+As you head south you find a young woman named Thea who is a scout for Duke Isren; she has been badly wounded by an unusually aggressive bear. She's surprised by your generosity, and asks to travel with folks until they make it to the closest town (Amis). 
+
+The sword leads you all south, seemingly towards Amis, and along the way you avoid being seen by a troupe of soldiers heading along the road. Their heraldry indicate that they are from the nearby province of Stonfell, also of the Isren dutchy. They seem headed for Hovran. 
+
+There are several rumbles of the earth as you approach Amis.
+
+At Amis, it becomes clear that the troupe likely has been pillaging and burning along their way. Amis is in bad shape and you stop to help with the wounded. Folks there seem more welcoming of your unusual apperance. During this time Thea appears to have taken her leave. It's not exactly clear where she went, but she said she was planing to go to Rayden, so that's one obvious guess. She did mention that she wanted to get news of the attack to her superiors. 
+
+You all continue southwards, as the sword directs. Further rumbling ensues. You see a rift in the world which appears to be moving towards the the city of Rayden. 
+
+There is some debate about whether to head towards Rayden, but you conclude that it is not clear what you can do there, so you continue heading south as the sword directs, passing through many small towns, all of which appear to have been raided for food by the invading army. The Duke has clearly lost control of the situation in the Northern provinces and Rayden in in for a hard winter with little food.
+
+### A flash from the sky
+
+As you approach a small hamlet, following the path of the river, you see a flash in the sky, some bright white light traveling at high speed. It approaches the hamlet, slowing down as it goes: it might be a person?? Later there are flashes and you and many of the villagers watch from a distance as some sort of battle occurs within an encampment placed outside the city. It appears to be the Duke's followers. You can see much detail from afar.
+
+An explosion occurs, and you fall unconscious from the blast.
+
+The few of you who wake up first begin to investigate the situation and help with those wounded in the explosion. From the description of a shocked and confused paige sitting near the dead body of a strange creature the Duke and a woman named Miran who flew in the sky battled one another. There was some sort of discussion before the battle began: Miran appeared to want something from the Duke (the paige did not pick up the entire conversation). Miran killed the Duke in the final explosion it seems and flew away. The Duke's clothes and possession now surround a creature entirely foreign to the paige and he seems to believe that the Duke had been taken over by this creature (whose form is only now apparent); he seems to have seen some of the transformation from human to... whatever this is.
+
+To your eyes, it looks like one of Halgothiask's race: grey pebbly skin covers his body. The sword is pointing at the body.
+
+On his body you find a small metal trinket: it has an intricate shape of interlocking rings and gears, and it's shape perfectly fits in a hole at the bottom of the Sword of Halgothiask. A rift to another place opens before you. Delphius speaks in an unusual, deeper voice, claiming to be the sword, who asks you to bring him back to his people, somewhere inside this rift. The rift should stay open, the sword explains.
+
+# Through the Rift
+
+You follow the sword through the rift and begin to explore the strange, metallic building inside. There are devices you do not understand, and it quickly becomes clear that part of the riftworld has invaded this place. It is swarming with strange, and dangerous creatures.
+
+
+
+
+
