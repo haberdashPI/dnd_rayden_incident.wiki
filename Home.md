@@ -79,9 +79,27 @@ On his body you find a small metal trinket: it has an intricate shape of interlo
 
 ### Through the Rift
 
-You follow the sword through the rift and begin to explore the strange, metallic building inside. There are devices you do not understand, and it quickly becomes clear that part of the riftworld has invaded this place. It is swarming with strange, and dangerous creatures.
+You follow the sword through the rift and begin to explore the strange, metallic building inside. There are devices you do not understand, and it quickly becomes clear that part of the riftworld has invaded this place. It is swarming with strange, and dangerous creatures. Encroaching into the walls of the steel building is are purple, cave-like cavities. The walls are a hard spoungy material, and rivers of deep purple/pink flow every-which-way. In the water are tiny irridescent motes, and thick crystals jut through the surface of the cave and through the metal walls. These crystals provide the only light.
 
+You face a variety of dangers as you explore the area: giant cockroaches that survive the loss of their head; Living bits of the river where the motes coalesce and try to strangle and pull you into the water; a swarm of ghastly tiny humanoids, living cobble stones, a carnivorous plant and, eventually the familiar giant tree grubs and mushrooms you have encountered before. Several places are filled with a mist that, when you step through it, disorients you and causes you to loose your sense of time. Those who are outside perceive only a few seconds have passed.
 
+The sword eventually directs you to a living whirlpool in the water who is looking for their child. The whirlpool asks you to find a talking tree: it will know where the child is. You decide to help the whirlpool rather than test your ability to fight your way through it (where the sword wishes to go).
 
+You encounter a strange plant like entity in the ceiling that bonds with you and shifts your emotions. Harming it harms those who have bonded with it; Gilbert acts quickly to kill it before things get out of hand, though Artz suffers badly from the attack.
 
+At this point Delphius brings those who did not recover from the explosion into the rift as well and you all join together to search for the tree. You find what appears to be a baby of Halgothiask's race.
+
+You search blindly, struggling to survive in this strange place. As you rest, you hear the screams of cockroaches: being eaten by... something in the dark. You choose to avoid the area in your future travels. One of you sees a transparent figure in the dark: one of Halgothiask's kind, but it disappears quickly. 
+
+### Speaking to the tree
+
+Willis eventually suggests you follow the tree grubs, since that is probably where a talking tree will be (the grubs are an earlier lifecycle of the trees). It tells you that you can inform the whirlpool that their child is in the central district. 
+
+However, it says that it would love to travel with you, and help you on your journey. Teach what it can. It speaks ominously of your own nature: "oh, you believe you are human?". It seems amused by what it says are your mis-understandings. "You should learn more!". 
+
+Delphius speaks up in this moment, says the trees are not to be trusted, and that if you decide to bring along the tree, they will leave you. The sword feels the same way as Delphius. You must choose between the advice of Delphius and the aid of the Sword or the advice of the tree. 
+
+All of you are uncertain, and decide to cast a vote. The vote is close (NOTE: record your votes here if you'd like, and any reasoning you want to give), but it's decided that you will leave the tree here. 
+
+It indicates that you can always change your mind and leaves you with one final bit of information: "my children may still try to hurt you (as they did before), but if I come with you, they will leave you alone".
 
