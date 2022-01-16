@@ -121,8 +121,10 @@ You learn:
 - The riftworld is probably still too dangerous for you, from Moralvian's judgement.
 - There are just a few Therolesian's left: just the one baby you have, and two others babies, still in this building; he asks you to take them).
 - Even those transformed who appear to be allies can betray at the worst moment: this is how the Therolesian have come to be nearly extinct. - He gives you a ring, which you can use to make sense of the books on these shelves.
+- Moralvian says the Circlet of Ith'ko should protect against such betrayals.
 - The riftworms are not a single mindless group: they have different plans and intentions, and some are not hostile. It could be worth speaking to some of them (but it's hard to know before-hand which... there's great risk). Moralvian believes this is important, but notes that it was a controversial belief among the Therolesians.
 - This building was a vessel that traveled between worlds
+- It was infested by riftworld creatures
 
 NOTE: it's possible I've left something off this list, if anyone remembers anything else I told you, let me know!!
 
