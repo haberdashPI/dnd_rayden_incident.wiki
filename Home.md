@@ -4,7 +4,7 @@ This is the wiki for the Rayden Incident D&D campaign. To edit this wiki, which 
 
 ## Glossary
 
-- [[Sam Tanner]]
+- [[Sammuel Tanner]]
 - [[Wilma Tanner]]
 - [[Sir Bedish]]
 - [[Billis Thitwitch]]
