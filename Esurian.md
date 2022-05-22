@@ -1,0 +1,1 @@
+Esurian is the [[emberworm]] that resides in Hovran in a human form. A large harry man with a thick black beard. He has provided some information, but he doesn't seem all that interested in helping the party in any material way.
