@@ -1,0 +1,1 @@
+Stellaria is a [[Flithidir]]. She sought the party's aid to return to her people in safety, offering to give the party the opportunity to meet a powerful air spirit ([[Temund]]) that might help them.
