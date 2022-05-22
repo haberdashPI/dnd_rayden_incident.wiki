@@ -1,0 +1,1 @@
+Havram is a Yubrtha who's tribe fell under a strange curse; he hopes to return to his people and free them of the curse.
