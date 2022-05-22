@@ -1,0 +1,1 @@
+The Therolesians are a strange race of gray scaled creatures who were highly technologically advanced. They have the power to create vessels that travel between worlds. They are adversaries of the emberworms, and Halgothiask, who's sword the party has, fought and killed and emberworm before dying himself. 
