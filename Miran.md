@@ -1,0 +1,1 @@
+The party has only heard a brief mention of Miran; this person flew down from the sky and attacked the Duke, killing him. She appears to be quite powerful, given that she could fly and create magical explosions, at least according to the squire the party spoke to.
