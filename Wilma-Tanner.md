@@ -1,0 +1,1 @@
+Wilma is the wife of [[Samuel Tanner]]. She has been instrumental in many of the logistics of Tannercave's success.
