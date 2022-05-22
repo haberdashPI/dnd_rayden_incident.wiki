@@ -1,0 +1,1 @@
+Sir Bedish was captured by the party during the ploy to convince the outside world that the cave was dangerous. His map has several notes on it of a cryptic and unclear nature.
