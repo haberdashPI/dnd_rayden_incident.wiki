@@ -1,0 +1,1 @@
+Billis was one of the transformed that the party rescued from the Duke's agents. He is a Bugbear in appearance and is now part of the Tannercave town council.
