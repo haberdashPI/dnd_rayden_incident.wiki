@@ -4,17 +4,20 @@ This is the wiki for the Rayden Incident D&D campaign. To edit this wiki, which 
 
 ## Glossary
 
+(Ordered approximately from most to least familiar characters)
+
 - [[Samuel Tanner]]
 - [[Wilma Tanner]]
-- [[Sir Bedish]]
-- [[Billis Thitwitch]]
-- [[Ramon Firk]]
 - [[Havram]]
 - [[Stellaria]]
-- [[Miran]]
 - [[Esurian]]
 - [[Moralvian]]
 - [[Therolesians]]
+- [[Sir Bedish]]
+- [[Billis Thitwitch]]
+- [[Ramon Firk]]
+- [[Miran]]
+
 
 ## The Story So Far
 
