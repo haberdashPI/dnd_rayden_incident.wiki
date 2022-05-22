@@ -4,7 +4,7 @@ This is the wiki for the Rayden Incident D&D campaign. To edit this wiki, which 
 
 ## Glossary
 
-(Ordered approximately from most to least familiar characters)
+(Ordered approximately from most to least familiar things)
 
 - [[Samuel Tanner]]
 - [[Wilma Tanner]]
