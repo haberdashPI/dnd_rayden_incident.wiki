@@ -17,6 +17,8 @@ This is the wiki for the Rayden Incident D&D campaign. To edit this wiki, which 
 - [[Billis Thitwitch]]
 - [[Ramon Firk]]
 - [[Miran]]
+- [[Urtha]]
+- [[Gill]]
 
 
 ## The Story So Far
