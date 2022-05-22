@@ -1,0 +1,1 @@
+Ramon Firk was a transformed rescued by the party from the Duke's agents. She almost never wakes up, and hovers above the ground roughly 2 ft. and floats along, seeming to follow those she trusts.
