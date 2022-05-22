@@ -1,0 +1,1 @@
+Moralvian was a Therolesian that told the party about the possibility of searching for a way to close the rifts by finding the ghosts of past Therolesians scattered throughout the riftworld. He also gave the party a ring that can be used to read through an enormous library of Therolesian knowledge, which the Gunther has been slowly reading through.
