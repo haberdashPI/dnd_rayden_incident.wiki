@@ -1,0 +1,1 @@
+Gill is an ancestor spirit of the earth. He resides just outside the Tannercaver.
